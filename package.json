@@ -1,0 +1,49 @@
+{
+  "name": "madanapalle-fresh-mart",
+  "version": "1.0.0",
+  "description": "Online retail store for vegetables, fruits and dairy items for Madanapalle local customers",
+  "main": "server/server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "install-server": "cd server && npm install",
+    "install-client": "cd client && npm install",
+    "install-all": "npm run install-server && npm run install-client",
+    "start": "cd server && npm start"
+  },
+  "keywords": [
+    "grocery",
+    "vegetables",
+    "fruits",
+    "dairy",
+    "madanapalle",
+    "ecommerce"
+  ],
+  "author": "Madanapalle Fresh Mart",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/uuid": "^11.0.0",
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "@tailwindcss/aspect-ratio": "^0.4.2",
+    "axios": "^1.12.2",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "firebase": "^12.3.0",
+    "framer-motion": "^12.23.24",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.1",
+    "pg": "^8.16.3",
+    "pg-hstore": "^2.3.4",
+    "react-otp-input": "^3.1.1",
+    "sequelize": "^6.37.7",
+    "sqlite3": "^5.1.7",
+    "twilio": "^5.10.2",
+    "typescript": "^5.9.3"
+  }
+}

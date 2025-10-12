@@ -1,0 +1,12 @@
+# Server gitignore
+node_modules/
+build/
+dist/
+.cache/
+*.log
+.env
+data/*.db
+uploads/*
+!uploads/.gitkeep
+.tsbuildinfo
+tsconfig.tsbuildinfo

@@ -1,0 +1,70 @@
+/* Banner Carousel Styles */
+.carousel-container {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.carousel-slide {
+  display: none;
+  width: 100%;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.carousel-slide.active {
+  display: block;
+}
+
+.carousel-slide:first-child {
+  display: block;
+}
+
+/* Auto-rotate carousel */
+.carousel-container .carousel-slide {
+  animation: slideRotate 15s infinite;
+}
+
+.carousel-container .carousel-slide:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.carousel-container .carousel-slide:nth-child(2) {
+  animation-delay: 5s;
+}
+
+.carousel-container .carousel-slide:nth-child(3) {
+  animation-delay: 10s;
+}
+
+@keyframes slideRotate {
+  0%, 33.33% {
+    opacity: 1;
+    display: block;
+  }
+  33.34%, 100% {
+    opacity: 0;
+    display: none;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive banner text */
+@media (max-width: 768px) {
+  .carousel-slide h1 {
+    font-size: 2.5rem !important;
+  }
+  
+  .carousel-slide p {
+    font-size: 1rem !important;
+  }
+}

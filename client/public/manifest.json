@@ -1,0 +1,27 @@
+{
+  "short_name": "Fresh Mart",
+  "name": "Madanapalle Fresh Mart",
+  "description": "Fresh vegetables, fruits, and dairy products delivered to your doorstep in Madanapalle",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "vurksha_logo.jpeg",
+      "type": "image/jpeg",
+      "sizes": "192x192"
+    },
+    {
+      "src": "vurksha_logo.jpeg",
+      "type": "image/jpeg",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#22c55e",
+  "background_color": "#ffffff",
+  "categories": ["shopping", "food"]
+}
